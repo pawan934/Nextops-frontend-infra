@@ -1,0 +1,16 @@
+# Local Terraform directories & state files
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Optional: uncomment below if you don't want tfvars/passwords in Git
+# *.tfvars
+# *.tfvars.json
